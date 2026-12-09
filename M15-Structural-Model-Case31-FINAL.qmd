@@ -738,11 +738,11 @@ Overall, this assignment demonstrates how SEM can integrate latent constructs an
 
 ## GitHub Repository
 
-[GitHub Repository](https://github.com/USERNAME/REPOSITORY)
+[GitHub Repository](https://github.com/carmenjimenez97/M15-Structural-Model-Case31)
 
 ## Published GitHub Pages Report
 
-[GitHub Pages Report](https://USERNAME.github.io/REPOSITORY/)
+[GitHub Pages Report](https://carmenjimenez97.github.io/M15-Structural-Model-Case31/M15-Structural-Model-Case31-FINAL.html)
 
 ## R Session Information
 
